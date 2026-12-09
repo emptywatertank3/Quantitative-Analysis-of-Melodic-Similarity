@@ -5,12 +5,12 @@
 ## Reference settings
 
 - **Baseline inputs:** public MCIC MIDI; 108 Full cases and 39 Subset1 perceptual cases. Yuan ID 14 (Vargas v. Pfizer) is excluded from the 39-case mapping.
-- **Labels:** the author confirmed that the 10 included MCIC cases with `Decision = -` were treated as positive (1).
+- **Labels:** per personal communication with the first author (2026), the 10 included MCIC cases with `Decision = -` were treated as positive (1).
 - **Perceptual mapping:** Yuan raw data `MelodySimilarity`, case-level values aggregated across 23 melody-only participants as reported by Yuan et al.; 39 case/title matches were checked. Yuan data are 1–5, while paper footnote 11 says 0–5. Pearson correlation is invariant to this constant shift.
-- **IDF corpus:** author confirmed MTC-FS plus MCIC Full-Dataset melodies.
-- **TF/IDF:** author confirmed that the tutorial had errors. In the experiment, TF-IDF was computed with `TfidfVectorizer`; IDF was read from `vectorizer.idf_`; TF was recovered by dividing TF-IDF by IDF. Per-token weights were looked up by token string and applied at each token occurrence.
+- **IDF corpus:** per personal communication with the first author (2026), MTC-FS plus MCIC Full-Dataset melodies were used.
+- **TF/IDF:** per personal communication with the first author (2026), TF-IDF was computed with `TfidfVectorizer`; IDF was read from `vectorizer.idf_`; TF was recovered by dividing TF-IDF by IDF. Per-token weights were looked up by token string and applied at each token occurrence.
 - **Word2Vec:** `vector_size=512`, `window=10`, `min_count=2`, `sg=1`; unspecified settings follow Gensim defaults. Reference runs used Gensim 4.3.3, `epochs=5`, `negative=5`. Five-seed reference: seeds 1–5, `workers=1`, `PYTHONHASHSEED=0`. The earlier v4 single run used `workers=3` and is not the reference result.
-- **Weight normalization:** `per_component` is primary because the author said each component is normalized before combination; `after_combine` is retained as a comparison. The implementation assumes per-melody normalization; whether the author normalized per melody or across the corpus remains unspecified.
+- **Weight normalization:** `per_component` is primary, based on personal communication with the first author (2026) that components are normalized before combination; `after_combine` is retained as a comparison. The implementation assumes per-melody normalization; whether normalization statistics were computed per melody or across the corpus remains unspecified.
 - **Metrics:** scores rounded to 10 decimals before AUC, threshold/accuracy, and Pearson calculations. Accuracy uses the best accuracy over tested score thresholds with the pipeline's tie rule; threshold candidate and label details are documented in the run manifest. That tie rule is an implementation choice, not a recovered author setting.
 
 ## Key outcomes
@@ -23,7 +23,7 @@
 | Rhythm | 2,413 | 2,413 | 1,184 | 1,184 |
 | ALL | 7,403 | 7,379 | 3,128 | 3,112 |
 
-The supplementary base/final dictionary sizes 3,092 / 1,567 / 4,593 (Pitch/Rhythm/ALL) are not reproduced by the final-frequency recount hypothesis. Recounting candidate frequencies in the final BPE-encoded corpus yields 4,577 / 2,278 / 7,135 candidates above the strict `count > 10` cutoff. No dictionary was padded or truncated to force a match.
+The supplementary base/final dictionary sizes 3,092 / 1,567 / 4,593 (Pitch/Rhythm/ALL) are not reproduced by the final-frequency recount hypothesis. Recounting candidate frequencies in the final BPE-encoded corpus yields 4,577 / 2,278 / 7,135 candidates above the strict `count > 10` cutoff. The base dictionary is truncated to the supplementary size (3,092/1,567/4,593) only to mirror the reported setting. N=100/500/1000 token sets were verified to be identical when drawn from the untruncated candidates, and the Full dictionary is drawn from the candidates directly, so no reported result depends on this truncation.
 
 ### Remaining Figure 3 gaps
 
@@ -52,5 +52,6 @@ The supplementary phrase “For evaluation, the original source is used” was i
 - `results/paper_reference_values.csv`: graph/supplement reference readings and sources.
 - `results/bpe_candidate_size_counts.csv`: candidate frequency recount.
 - `results/midi_reader_dictionary_sizes.csv`: V1/V2/V3 MIDI-reader vocabulary-size diagnostic.
+- `results/dictionary_truncation_check.csv`: nine base-versus-candidate token-set checks; all passed. `data/mcic_yuan_mapping_ids.csv` stores case IDs only; `build_perceptual_mapping.py` joins the source score at run time.
 
 Raw datasets, models, caches, and per-case similarity scores are not redistributed.
