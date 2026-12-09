@@ -1,10 +1,12 @@
 {
   "mtc_archive": "/path/to/MTC-FS-INST-2.0.tgz",
   "mel2word_module": "/path/to/Mel2word/mel2word.py",
+  "mel2word_old_module": "/path/to/Mel2word/mel2word_b27f856.py",
   "mcic_midi_dir": "/path/to/MCIC/MCIC DATA/MIDI FILES",
   "mcic_metadata_xlsx": "/path/to/MCIC workbook.xlsx",
   "yuan_csv": "/path/to/Yuan raw data.csv",
-  "perceptual_mapping_csv": "/path/to/mcic_yuan_perceptual_mapping.csv",
+  "perceptual_mapping_ids_csv": "data/mcic_yuan_mapping_ids.csv",
+  "perceptual_mapping_csv": "",
   "expected_mtc_midi_mono_files": 18109,
   "features": {
     "pitch": {"feature_option": 1, "base_min_frequency": 10, "base_max_length": 11, "sub_min_frequency": 14, "sub_max_length": 5, "expected_candidate_vocab": 4846, "expected_base_vocab": 3092, "expected_full_vocab": 2399},
