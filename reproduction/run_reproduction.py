@@ -27,6 +27,7 @@ from scipy.stats import pearsonr, rankdata, norm
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics import roc_auc_score
 from sklearn.metrics import roc_curve
+from build_perceptual_mapping import build_perceptual_mapping
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(line_buffering=True)
@@ -261,7 +262,7 @@ def load_cases():
             continue
         label = parse_binary(sg.iloc[0][decision_col])
         if label is None:
-            # The author confirmed the ten included settlement cases are label 1.
+            # Per personal communication with the first author (2026), included settlements are label 1.
             label = 1
         cases.append({"case_id": int(case_id), "file_a": files[0], "file_b": files[1],
                       "label": label, "Full": full == 1,
@@ -560,7 +561,18 @@ def main():
     mcic_dir = Path(CFG["mcic_midi_dir"])
     mcic = load_m2w_dataset(module, mcic_dir, "mcic_m2w.pkl")
     cases = load_cases()
-    mapping = pd.read_csv(Path(CFG["perceptual_mapping_csv"]))
+    ids_path = Path(CFG.get("perceptual_mapping_ids_csv", "data/mcic_yuan_mapping_ids.csv"))
+    if not ids_path.is_absolute():
+        ids_path = HERE / ids_path
+    legacy_value = CFG.get("perceptual_mapping_csv", "")
+    legacy_path = Path(legacy_value) if legacy_value else None
+    if legacy_path is not None and not legacy_path.is_absolute():
+        legacy_path = HERE / legacy_path
+    mapping = build_perceptual_mapping(
+        yuan_csv=Path(CFG["yuan_csv"]),
+        ids_csv=ids_path,
+        legacy_mapping_csv=legacy_path,
+    )
     verify_single_weight_order_equivalence()
     subset_counts = {name: sum(c[name] for c in cases) for name in ("Full", "Subset1", "Subset2")}
     run_manifest = {
