@@ -4,7 +4,7 @@ Inputs: configured reproduction data plus a prior run's case_similarity_raw.csv
 and labels loaded by run_reproduction.py. Outputs: all-config and Figure 3
 diagnostic CSVs plus a note under results_diagnostics/youden/ by default.
 Exact command (from reproduction/):
-  `M2W_INPUT_RESULTS_DIR=results_v3 python diagnostics/check_youden_accuracy.py`
+  `M2W_INPUT_RESULTS_DIR=results_seed_reference/seed_runs/seed1 python diagnostics/check_youden_accuracy.py`
 No Word2Vec training is performed and no pipeline definition is changed.
 """
 from __future__ import annotations
@@ -24,7 +24,9 @@ sys.path.insert(0, str(HERE))
 import run_reproduction
 
 
-RESULTS = Path(os.environ.get("M2W_INPUT_RESULTS_DIR", HERE / "results_v3")).resolve()
+RESULTS = Path(os.environ.get(
+    "M2W_INPUT_RESULTS_DIR", HERE / "results_seed_reference" / "seed_runs" / "seed1"
+)).resolve()
 OUT = Path(os.environ.get("M2W_DIAGNOSTICS_DIR", HERE / "results_diagnostics" / "youden")).resolve()
 CONFIG = ["feature", "dictionary", "weight", "normalization", "normalization_order"]
 DATASETS = ("Full", "Subset1", "Subset2")
