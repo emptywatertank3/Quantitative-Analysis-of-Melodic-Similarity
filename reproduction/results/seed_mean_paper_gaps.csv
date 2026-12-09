@@ -1,0 +1,61 @@
+metric,dataset,feature,dictionary,series,weight,normalization,normalization_order,seed_mean,std_sample,paper_reading,gap_seed_mean_minus_paper,flag_threshold,flag_abs_gap_gt_threshold,figure3_raw_reading,raw_reference_source
+AUC,Full,all,Full,Raw tokens,,,after_combine,0.6124819624819624,0.0044432378752387,0.575,0.03748196248196245,0.02,True,0.575,Figure 3
+AUC,Full,all,Full,Raw tokens,,,per_component,0.6124819624819624,0.0044432378752387,0.575,0.03748196248196245,0.02,True,0.575,Figure 3
+AUC,Full,all,Full,TV×TF×IDF,TV_TF_IDF,Robust,after_combine,0.5506132756132757,0.0031283525813389,0.59,-0.0393867243867243,0.02,True,,Figure 3 weighted point
+AUC,Full,all,Full,TV×TF×IDF,TV_TF_IDF,Robust,per_component,0.6304473304473304,0.0053300789499973,0.59,0.0404473304473304,0.02,True,,Figure 3 weighted point
+AUC,Full,all,N0,Raw tokens,,,after_combine,0.6091630591630592,0.0038229326960285,0.605,0.004163059163059257,0.02,False,0.61,Supplementary w=None-only
+AUC,Full,all,N0,Raw tokens,,,per_component,0.6091630591630592,0.0038229326960285,0.605,0.004163059163059257,0.02,False,0.61,Supplementary w=None-only
+AUC,Full,all,N0,TV×TF×IDF,TV_TF_IDF,Robust,after_combine,0.6203463203463204,0.0036308766638054,0.61,0.010346320346320437,0.02,False,,Figure 3 weighted point
+AUC,Full,all,N0,TV×TF×IDF,TV_TF_IDF,Robust,per_component,0.601010101010101,0.0032266493181815,0.61,-0.008989898989898992,0.02,False,,Figure 3 weighted point
+AUC,Full,all,N100,Raw tokens,,,after_combine,0.6077922077922078,0.002787365623677,0.595,0.0127922077922078,0.02,False,0.595,Figure 3
+AUC,Full,all,N100,Raw tokens,,,per_component,0.6077922077922078,0.002787365623677,0.595,0.0127922077922078,0.02,False,0.595,Figure 3
+AUC,Full,all,N100,TV×TF×IDF,TV_TF_IDF,Robust,after_combine,0.5937950937950939,0.0049791391565087,0.7,-0.10620490620490608,0.02,True,,Figure 3 weighted point
+AUC,Full,all,N100,TV×TF×IDF,TV_TF_IDF,Robust,per_component,0.6471861471861471,0.0059332194095954,0.7,-0.05281385281385287,0.02,True,,Figure 3 weighted point
+AUC,Full,all,N1000,Raw tokens,,,after_combine,0.6095959595959595,0.0040284687662752,0.56,0.049595959595959416,0.02,True,0.56,Figure 3
+AUC,Full,all,N1000,Raw tokens,,,per_component,0.6095959595959595,0.0040284687662752,0.56,0.049595959595959416,0.02,True,0.56,Figure 3
+AUC,Full,all,N1000,TV×TF×IDF,TV_TF_IDF,Robust,after_combine,0.4707431457431457,0.0025329710940176,0.61,-0.1392568542568543,0.02,True,,Figure 3 weighted point
+AUC,Full,all,N1000,TV×TF×IDF,TV_TF_IDF,Robust,per_component,0.6404040404040404,0.0021250615404074,0.61,0.030404040404040433,0.02,True,,Figure 3 weighted point
+AUC,Full,all,N500,Raw tokens,,,after_combine,0.6073593073593073,0.001796522308512,0.57,0.03735930735930737,0.02,True,0.57,Figure 3
+AUC,Full,all,N500,Raw tokens,,,per_component,0.6073593073593073,0.001796522308512,0.57,0.03735930735930737,0.02,True,0.57,Figure 3
+AUC,Full,all,N500,TV×TF×IDF,TV_TF_IDF,Robust,after_combine,0.6491702741702742,0.0013736964476666,0.625,0.024170274170274175,0.02,True,,Figure 3 weighted point
+AUC,Full,all,N500,TV×TF×IDF,TV_TF_IDF,Robust,per_component,0.6033910533910534,0.0010701585118464,0.625,-0.021608946608946633,0.02,True,,Figure 3 weighted point
+Accuracy,Full,all,Full,Raw tokens,,,after_combine,0.6518518518518519,0.0050715051620848,0.635,0.016851851851851896,0.02,False,0.635,Figure 3
+Accuracy,Full,all,Full,Raw tokens,,,per_component,0.6518518518518519,0.0050715051620848,0.635,0.016851851851851896,0.02,False,0.635,Figure 3
+Accuracy,Full,all,Full,TV×TF×IDF,TV_TF_IDF,LogMinMax,after_combine,0.6518518518518519,0.0050715051620848,0.635,0.016851851851851896,0.02,False,,Figure 3 weighted point
+Accuracy,Full,all,Full,TV×TF×IDF,TV_TF_IDF,LogMinMax,per_component,0.6555555555555556,0.0041408666249996,0.635,0.02055555555555555,0.02,True,,Figure 3 weighted point
+Accuracy,Full,all,N0,Raw tokens,,,after_combine,0.6388888888888888,0.0,0.665,-0.026111111111111196,0.02,True,0.595,Supplementary w=None-only
+Accuracy,Full,all,N0,Raw tokens,,,per_component,0.6388888888888888,0.0,0.665,-0.026111111111111196,0.02,True,0.595,Supplementary w=None-only
+Accuracy,Full,all,N0,TV×TF×IDF,TV_TF_IDF,LogMinMax,after_combine,0.6481481481481481,0.0,0.595,0.05314814814814817,0.02,True,,Figure 3 weighted point
+Accuracy,Full,all,N0,TV×TF×IDF,TV_TF_IDF,LogMinMax,per_component,0.6481481481481481,0.0,0.595,0.05314814814814817,0.02,True,,Figure 3 weighted point
+Accuracy,Full,all,N100,Raw tokens,,,after_combine,0.6481481481481481,0.0,0.665,-0.016851851851851896,0.02,False,0.665,Figure 3
+Accuracy,Full,all,N100,Raw tokens,,,per_component,0.6481481481481481,0.0,0.665,-0.016851851851851896,0.02,False,0.665,Figure 3
+Accuracy,Full,all,N100,TV×TF×IDF,TV_TF_IDF,LogMinMax,after_combine,0.6777777777777778,0.0041408666249996,0.695,-0.01722222222222214,0.02,False,,Figure 3 weighted point
+Accuracy,Full,all,N100,TV×TF×IDF,TV_TF_IDF,LogMinMax,per_component,0.6833333333333333,0.0041408666249996,0.695,-0.011666666666666603,0.02,False,,Figure 3 weighted point
+Accuracy,Full,all,N1000,Raw tokens,,,after_combine,0.65,0.0041408666249996,0.635,0.015000000000000013,0.02,False,0.635,Figure 3
+Accuracy,Full,all,N1000,Raw tokens,,,per_component,0.65,0.0041408666249996,0.635,0.015000000000000013,0.02,False,0.635,Figure 3
+Accuracy,Full,all,N1000,TV×TF×IDF,TV_TF_IDF,LogMinMax,after_combine,0.6666666666666666,0.0,0.655,0.011666666666666603,0.02,False,,Figure 3 weighted point
+Accuracy,Full,all,N1000,TV×TF×IDF,TV_TF_IDF,LogMinMax,per_component,0.6666666666666666,0.0,0.655,0.011666666666666603,0.02,False,,Figure 3 weighted point
+Accuracy,Full,all,N500,Raw tokens,,,after_combine,0.65,0.0041408666249996,0.625,0.025000000000000022,0.02,True,0.625,Figure 3
+Accuracy,Full,all,N500,Raw tokens,,,per_component,0.65,0.0041408666249996,0.625,0.025000000000000022,0.02,True,0.625,Figure 3
+Accuracy,Full,all,N500,TV×TF×IDF,TV_TF_IDF,LogMinMax,after_combine,0.6666666666666666,0.0,0.675,-0.008333333333333415,0.02,False,,Figure 3 weighted point
+Accuracy,Full,all,N500,TV×TF×IDF,TV_TF_IDF,LogMinMax,per_component,0.6907407407407407,0.010557179862029,0.675,0.01574074074074061,0.031671539586087,False,,Figure 3 weighted point
+Pearson,Subset1,all,Full,Raw tokens,,,after_combine,0.6548810000941454,0.0081517700266494,0.71,-0.05511899990585456,0.024455310079948202,True,0.71,Figure 3
+Pearson,Subset1,all,Full,Raw tokens,,,per_component,0.6548810000941454,0.0081517700266494,0.71,-0.05511899990585456,0.024455310079948202,True,0.71,Figure 3
+Pearson,Subset1,all,Full,TV×TF×IDF,TV_TF_IDF,Sqrt,after_combine,0.6592974972636869,0.007809196399794,0.715,-0.05570250273631305,0.023427589199382,True,,Figure 3 weighted point
+Pearson,Subset1,all,Full,TV×TF×IDF,TV_TF_IDF,Sqrt,per_component,0.6661052251088915,0.0072098184268563,0.715,-0.048894774891108495,0.0216294552805689,True,,Figure 3 weighted point
+Pearson,Subset1,all,N0,Raw tokens,,,after_combine,0.57922051134243,0.0030197774475163,0.545,0.03422051134242998,0.02,True,0.48,Supplementary w=None-only
+Pearson,Subset1,all,N0,Raw tokens,,,per_component,0.57922051134243,0.0030197774475163,0.545,0.03422051134242998,0.02,True,0.48,Supplementary w=None-only
+Pearson,Subset1,all,N0,TV×TF×IDF,TV_TF_IDF,Sqrt,after_combine,0.5972948667940774,0.0034636024616337,0.48,0.11729486679407741,0.02,True,,Figure 3 weighted point
+Pearson,Subset1,all,N0,TV×TF×IDF,TV_TF_IDF,Sqrt,per_component,0.5734735993275117,0.0034776237038792,0.48,0.09347359932751176,0.02,True,,Figure 3 weighted point
+Pearson,Subset1,all,N100,Raw tokens,,,after_combine,0.6627555239388072,0.0085371945675377,0.64,0.0227555239388072,0.0256115837026131,False,0.64,Figure 3
+Pearson,Subset1,all,N100,Raw tokens,,,per_component,0.6627555239388072,0.0085371945675377,0.64,0.0227555239388072,0.0256115837026131,False,0.64,Figure 3
+Pearson,Subset1,all,N100,TV×TF×IDF,TV_TF_IDF,Sqrt,after_combine,0.6675076296176435,0.008539583685313,0.66,0.0075076296176435076,0.025618751055939002,False,,Figure 3 weighted point
+Pearson,Subset1,all,N100,TV×TF×IDF,TV_TF_IDF,Sqrt,per_component,0.6470285089135261,0.0086581020900859,0.66,-0.012971491086473885,0.0259743062702577,False,,Figure 3 weighted point
+Pearson,Subset1,all,N1000,Raw tokens,,,after_combine,0.6201506589041739,0.0103720007750097,0.625,-0.004849341095826132,0.031116002325029098,False,0.625,Figure 3
+Pearson,Subset1,all,N1000,Raw tokens,,,per_component,0.6201506589041739,0.0103720007750097,0.625,-0.004849341095826132,0.031116002325029098,False,0.625,Figure 3
+Pearson,Subset1,all,N1000,TV×TF×IDF,TV_TF_IDF,Sqrt,after_combine,0.6310565553074501,0.0099159221181808,0.635,-0.0039434446925499245,0.029747766354542404,False,,Figure 3 weighted point
+Pearson,Subset1,all,N1000,TV×TF×IDF,TV_TF_IDF,Sqrt,per_component,0.6298635432500953,0.0096580717567177,0.635,-0.005136456749904705,0.0289742152701531,False,,Figure 3 weighted point
+Pearson,Subset1,all,N500,Raw tokens,,,after_combine,0.6261713473269211,0.0038769686909028,0.605,0.021171347326921164,0.02,True,0.605,Figure 3
+Pearson,Subset1,all,N500,Raw tokens,,,per_component,0.6261713473269211,0.0038769686909028,0.605,0.021171347326921164,0.02,True,0.605,Figure 3
+Pearson,Subset1,all,N500,TV×TF×IDF,TV_TF_IDF,Sqrt,after_combine,0.6401087146226907,0.0035287456066165,0.675,-0.034891285377309345,0.02,True,,Figure 3 weighted point
+Pearson,Subset1,all,N500,TV×TF×IDF,TV_TF_IDF,Sqrt,per_component,0.62760933020167,0.0033218891091311,0.675,-0.047390669798330065,0.02,True,,Figure 3 weighted point

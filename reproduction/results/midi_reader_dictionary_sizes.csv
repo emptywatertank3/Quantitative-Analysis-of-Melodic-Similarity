@@ -1,0 +1,10 @@
+feature,source_variant,candidate_size,full_size_q1_mode,supplement_candidate_target,supplement_full_target,candidate_delta_vs_target,full_delta_vs_target
+pitch,current_new_get_midi_baseline,4838,2395,4846,2399,-8,-4
+rhythm,current_new_get_midi_baseline,2413,1184,2413,1184,0,0
+all,current_new_get_midi_baseline,7403,3128,7379,3112,24,16
+pitch,V1_flatten_notes_chord_files_excluded,4771,2375,4846,2399,-75,-24
+rhythm,V1_flatten_notes_chord_files_excluded,2277,1102,2413,1184,-136,-82
+all,V1_flatten_notes_chord_files_excluded,7175,2970,7379,3112,-204,-142
+pitch,V2_top_note_no_stripTies_b27f856,4893,2437,4846,2399,47,38
+rhythm,V2_top_note_no_stripTies_b27f856,2369,1144,2413,1184,-44,-40
+all,V2_top_note_no_stripTies_b27f856,7410,3115,7379,3112,31,3

@@ -1,0 +1,9 @@
+config.json
+.venv/
+.uv-cache/
+cache/
+results_*/
+models/
+*.pkl
+*.model
+__pycache__/

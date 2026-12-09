@@ -1,0 +1,10 @@
+feature,dictionary_size,base_key_count,candidate_key_count,key_sets_identical,only_from_base,only_from_candidates
+pitch,100,100,100,True,0,0
+pitch,500,500,500,True,0,0
+pitch,1000,1000,1000,True,0,0
+rhythm,100,100,100,True,0,0
+rhythm,500,500,500,True,0,0
+rhythm,1000,1000,1000,True,0,0
+all,100,100,100,True,0,0
+all,500,500,500,True,0,0
+all,1000,1000,1000,True,0,0

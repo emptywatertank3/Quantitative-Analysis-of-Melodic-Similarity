@@ -1,0 +1,16 @@
+metric,dataset,dictionary,normalization,figure3_raw_reading,corrected_raw_reference,weighted_reference,raw_reference_source
+AUC,Full,N0,Robust,0.61,0.605,0.61,Supplementary w=None-only
+AUC,Full,N100,Robust,0.595,0.595,0.7,Figure 3 (unchanged)
+AUC,Full,N500,Robust,0.57,0.57,0.625,Figure 3 (unchanged)
+AUC,Full,N1000,Robust,0.56,0.56,0.61,Figure 3 (unchanged)
+AUC,Full,Full,Robust,0.575,0.575,0.59,Figure 3 (unchanged)
+Accuracy,Full,N0,LogMinMax,0.595,0.665,0.595,Supplementary w=None-only
+Accuracy,Full,N100,LogMinMax,0.665,0.665,0.695,Figure 3 (unchanged)
+Accuracy,Full,N500,LogMinMax,0.625,0.625,0.675,Figure 3 (unchanged)
+Accuracy,Full,N1000,LogMinMax,0.635,0.635,0.655,Figure 3 (unchanged)
+Accuracy,Full,Full,LogMinMax,0.635,0.635,0.635,Figure 3 (unchanged)
+Pearson,Subset1,N0,Sqrt,0.48,0.545,0.48,Supplementary w=None-only
+Pearson,Subset1,N100,Sqrt,0.64,0.64,0.66,Figure 3 (unchanged)
+Pearson,Subset1,N500,Sqrt,0.605,0.605,0.675,Figure 3 (unchanged)
+Pearson,Subset1,N1000,Sqrt,0.625,0.625,0.635,Figure 3 (unchanged)
+Pearson,Subset1,Full,Sqrt,0.71,0.71,0.715,Figure 3 (unchanged)
