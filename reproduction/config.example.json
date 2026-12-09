@@ -1,0 +1,27 @@
+{
+  "mtc_archive": "/path/to/MTC-FS-INST-2.0.tgz",
+  "mel2word_module": "/path/to/Mel2word/mel2word.py",
+  "mcic_midi_dir": "/path/to/MCIC/MCIC DATA/MIDI FILES",
+  "mcic_metadata_xlsx": "/path/to/MCIC workbook.xlsx",
+  "yuan_csv": "/path/to/Yuan raw data.csv",
+  "perceptual_mapping_csv": "/path/to/mcic_yuan_perceptual_mapping.csv",
+  "expected_mtc_midi_mono_files": 18109,
+  "features": {
+    "pitch": {"feature_option": 1, "base_min_frequency": 10, "base_max_length": 11, "sub_min_frequency": 14, "sub_max_length": 5, "expected_candidate_vocab": 4846, "expected_base_vocab": 3092, "expected_full_vocab": 2399},
+    "rhythm": {"feature_option": 2, "base_min_frequency": 10, "base_max_length": 11, "sub_min_frequency": 14, "sub_max_length": 8, "expected_candidate_vocab": 2413, "expected_base_vocab": 1567, "expected_full_vocab": 1184},
+    "all": {"feature_option": 3, "base_min_frequency": 10, "base_max_length": 11, "sub_min_frequency": 14, "sub_max_length": 3, "expected_candidate_vocab": 7379, "expected_base_vocab": 4593, "expected_full_vocab": 3112}
+  },
+  "dictionary_sizes": [0, 100, 500, 1000, "Full"],
+  "word2vec": {
+    "vector_size": 512,
+    "window": 10,
+    "min_count": 2,
+    "sg": 1,
+    "epochs": 5,
+    "negative": 5,
+    "workers": 3,
+    "seed": 1,
+    "unspecified_parameters": "Pinned to resolved Gensim 4.3.3 defaults for epochs, negative, workers, and seed"
+  },
+  "normalization_order": ["after_combine", "per_component"]
+}
