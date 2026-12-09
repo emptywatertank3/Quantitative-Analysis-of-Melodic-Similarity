@@ -22,10 +22,11 @@ Obtain the following separately and configure their paths in `config.json`:
 2. MCIC MIDI files and the MCIC workbook.
 3. `mel2word.py` from the public Mel2Word repository.
 4. Yuan raw data CSV containing `stimuli ID` and `MelodySimilarity`.
+5. For the reader-version diagnostic only, `mel2word_old_module`. In the Mel2word repository, create it with `git show b27f856:mel2word.py > mel2word_b27f856.py` and set its path in `config.json`.
 
 The ID-only map `data/mcic_yuan_mapping_ids.csv` is included. It has 39 matched cases and Yuan ID 14 marked excluded; it contains no perceptual scores. At run time, the pipeline joins those IDs to `MelodySimilarity` in the Yuan CSV and checks that there are 39 matched cases. If `perceptual_mapping_csv` is set in `config.json`, the input check also verifies that the joined scores equal that legacy mapping file. The legacy mapping is optional and is not needed for a clean run.
 
-Datasets, trained Word2Vec models, caches, and the user's MuseScore MIDI exports are not included or redistributed. Check source licenses and access terms.
+Datasets, trained Word2Vec models, caches, and manually exported MuseScore MIDI files are not included or redistributed. Check source licenses and access terms.
 
 ## Run
 
@@ -35,8 +36,9 @@ Use Python 3.12 and `uv`. In this directory:
 cp config.example.json config.json
 # Edit config.json and set the five source-data/code paths.
 ./setup_cpu.sh
-python check_inputs.py
 ```
+
+`setup_cpu.sh` installs the dependencies and runs `.venv/bin/python check_inputs.py`.
 
 For one full, nondeterministic setup run (`workers=3`):
 
@@ -56,7 +58,7 @@ The reference run uses seeds 1–5 and `workers=1`.
 
 ## Results and diagnostic provenance
 
-- `results/figure3_consolidated_comparison.csv` contains paper graph readings, five-seed MCIC baseline results, and Yuan-original alternative columns. The MCIC values are derived from the five-seed outputs. The Yuan-original columns were produced by a separate evaluation script that consumed the user's 78 MuseScore exports; that script and those local exports are not included in this PR. Treat those columns as a reported sensitivity result, not a directly rerunnable output from the files here.
+- `results/figure3_consolidated_comparison.csv` contains paper graph readings, five-seed MCIC baseline results, and Yuan-original alternative columns. The MCIC values are derived from the five-seed outputs. The Yuan-original columns were produced by a separate evaluation script using manually exported MuseScore MIDI files; that script and those local exports are not included in this PR. Treat those columns as a reported sensitivity result, not a directly rerunnable output from the files here.
 - `results/bpe_candidate_size_counts.csv` is produced by `diagnostics/recount_bpe_final_freq.py`.
 - `results/midi_reader_dictionary_sizes.csv` is produced by `diagnostics/compare_get_midi_versions.py`.
 - `results/dictionary_truncation_check.csv` is produced by `diagnostics/check_dictionary_truncation.py`.
