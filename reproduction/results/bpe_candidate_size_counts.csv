@@ -1,0 +1,4 @@
+feature,candidate_vocab_size,distinct_candidates_observed_in_final_bped,candidates_with_final_frequency_gt_10,candidates_with_final_frequency_eq_10,candidate_tokens_not_seen_final,merge_count,min_freq_stop_rule,max_length
+pitch,4838,4831,4577,45,7,4838,> 10; stop when top unused candidate frequency <= 10,11
+rhythm,2413,2412,2278,30,1,2413,> 10; stop when top unused candidate frequency <= 10,11
+all,7403,7388,7135,66,15,7403,> 10; stop when top unused candidate frequency <= 10,11
